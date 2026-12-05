@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login &amp; Register - Al-Asima Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index.html">
+  <div id="app-header"></div>
+
+  <div class="container">
+    <div class="page-head">
+      <h2>Clinic Portal Sign In &amp; Patient Registration</h2>
+      <p>Sign in as Patient, Doctor, or Administrator, or create a new patient account to book appointments.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="panel">
+        <h3>User Login</h3>
+        <div id="auth-msg" class="notice">Demo password for seeded accounts: <strong>123456</strong> (Patient: <code>salma@clinic.edu</code> | Doctor: <code>karim@clinic.edu</code> | Admin: <code>admin@clinic.edu</code>).</div>
+        <form id="login-form">
+          <div class="form-row">
+            <label for="login-role">Account Role</label>
+            <select id="login-role" name="role">
+              <option value="patient">Patient</option>
+              <option value="doctor">Doctor</option>
+              <option value="admin">Administrator</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="login-email">Email Address</label>
+            <input type="email" id="login-email" value="salma@clinic.edu" required>
+          </div>
+          <div class="form-row">
+            <label for="login-password">Password</label>
+            <input type="password" id="login-password" value="123456" required>
+          </div>
+          <button type="submit">Sign In</button>
+        </form>
+      </div>
+
+      <div class="panel">
+        <h3>New Patient Registration</h3>
+        <div id="reg-msg" class="notice">Register once to browse doctors, check open time slots, and manage bookings.</div>
+        <form id="register-form">
+          <div class="form-row">
+            <label for="reg-name">Full Name</label>
+            <input type="text" id="reg-name" placeholder="e.g. Mariam Adel" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-email">Email Address</label>
+            <input type="email" id="reg-email" placeholder="mariam@clinic.edu" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-phone">Phone Number</label>
+            <input type="text" id="reg-phone" placeholder="01011223344" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-age">Age</label>
+            <input type="number" id="reg-age" min="1" max="110" value="22" required>
+          </div>
+          <div class="form-row">
+            <label for="reg-password">Password</label>
+            <input type="password" id="reg-password" placeholder="At least 4 characters" required>
+          </div>
+          <button type="submit">Create Patient Account</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div id="app-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

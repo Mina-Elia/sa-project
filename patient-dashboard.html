@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patient Dashboard - Al-Asima Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="patient-dashboard.html">
+  <div id="app-header"></div>
+
+  <div class="container">
+    <div class="page-head">
+      <h2>Patient Dashboard</h2>
+      <p id="patient-welcome">Loading patient overview...</p>
+    </div>
+
+    <div class="kpi-row">
+      <div class="kpi-card">
+        <div class="kpi-num" id="kpi-doctors">0</div>
+        <div class="kpi-label">Available Doctors</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num" id="kpi-my-active">0</div>
+        <div class="kpi-label">My Scheduled Visits</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num" id="kpi-specialties">0</div>
+        <div class="kpi-label">Clinic Specialties</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-num" id="kpi-slots-today">10 / day</div>
+        <div class="kpi-label">Daily Time Slots per Doctor</div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <h3>Quick Search by Specialty</h3>
+      <form id="quick-spec-form" class="form-inline">
+        <div class="field-box">
+          <label for="quick-spec-select">Choose Medical Specialty</label>
+          <select id="quick-spec-select">
+            <option value="">All Specialties</option>
+            <option value="Cardiology">Cardiology</option>
+            <option value="Dermatology">Dermatology</option>
+            <option value="Pediatrics">Pediatrics</option>
+            <option value="Orthopedics">Orthopedics</option>
+            <option value="Internal Medicine">Internal Medicine</option>
+            <option value="ENT">ENT</option>
+          </select>
+        </div>
+        <button type="submit">Find Doctors</button>
+        <a class="btn btn-secondary" href="book-appointment.html">Book New Appointment</a>
+        <a class="btn btn-secondary" href="my-appointments.html">Manage My Appointments</a>
+      </form>
+    </div>
+
+    <div class="panel">
+      <h3>My Recent &amp; Upcoming Appointments</h3>
+      <table>
+        <thead>
+          <tr>
+            <th>Appointment ID</th>
+            <th>Doctor</th>
+            <th>Specialty</th>
+            <th>Date</th>
+            <th>Time Slot</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="patient-upcoming-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div id="app-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>

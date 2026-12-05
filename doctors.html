@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doctors List - Al-Asima Clinic</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="doctors.html">
+  <div id="app-header"></div>
+
+  <div class="container">
+    <div class="page-head">
+      <h2>Available Doctors &amp; Specialty Search</h2>
+      <p>Browse available clinic doctors, filter by specialty, view full profiles, or jump straight to open slots.</p>
+    </div>
+
+    <div class="panel">
+      <h3>Search &amp; Filter Doctors</h3>
+      <div class="form-inline">
+        <div class="field-box">
+          <label for="filter-specialty">Filter by Specialty</label>
+          <select id="filter-specialty"></select>
+        </div>
+        <div class="field-box">
+          <label for="filter-name">Search Doctor Name</label>
+          <input type="text" id="filter-name" placeholder="Type doctor name or specialty...">
+        </div>
+      </div>
+      <p id="doctors-match-count" style="margin: 10px 0 0 0; font-size: 12px; color: #52606d;"></p>
+    </div>
+
+    <div id="doctors-list-grid" class="grid-3"></div>
+  </div>
+
+  <div id="app-footer"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
